@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  --muted: 210 24% 92%;
+  --muted-foreground: 215 16% 38%;
+  --border: 214 22% 86%;
+  --input: 214 22% 86%;
+  --ring: 173 80% 30%;
+  --primary: 173 80% 26%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 39 92% 56%;
+  --accent-foreground: 222 47% 11%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+}
+
+.dark {
+  --background: 220 30% 8%;
+  --foreground: 210 30% 96%;
+  --muted: 216 20% 17%;
+  --muted-foreground: 215 16% 74%;
+  --border: 216 18% 22%;
+  --input: 216 18% 22%;
+  --ring: 173 75% 42%;
+  --primary: 173 75% 42%;
+  --primary-foreground: 220 30% 8%;
+  --accent: 43 90% 58%;
+  --accent-foreground: 220 30% 8%;
+  --destructive: 0 72% 58%;
+  --destructive-foreground: 0 0% 100%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.map-grid {
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.08) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
